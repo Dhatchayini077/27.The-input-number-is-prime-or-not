@@ -1,0 +1,1 @@
+# 27.The-input-number-is-prime-or-not
